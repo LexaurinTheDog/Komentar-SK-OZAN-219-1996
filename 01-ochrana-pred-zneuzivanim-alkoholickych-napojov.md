@@ -192,6 +192,11 @@ Ustanovenie § 5 upravuje, kto môže vyzvať na vyšetrenie na zistenie alkohol
 
 Príklad: Hliadka mestskej polície vyzve sedemnásťročného chlapca pri dôvodnom podozrení z požitia alkoholu na dychovú skúšku (ods. 2 a 4). Chlapec skúšku odmietne, preto ho hliadka vyzve na lekárske vyšetrenie s odberom krvi. Ak výsledok potvrdí alkohol, povinnosť uhradiť náklady vyšetrenia podľa ods. 9 dopadne na vyšetrovanú osobu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Tdo/71/2014](https://obcan.justice.sk/content/public/item/1ea941df-1cf3-4dd1-84b9-c3e54e177d31) — 27. 11. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Tdo-71-2014.md)
+  > „Dovolací súd preto skúmal, či bol tento dôkaz získaný zákonným spôsobom, ako to má na mysli ustanovenie § 119 ods. 2 Tr. por., teda či bol získaný z dôkazných prostriedkov podľa Trestného poriadku alebo podľa osobitného zákona. V danom prípade sa postupovalo podľa osobitného zákona, konkrétne podľa zákona NR SR č. 171/1993 Z. z. o Policajnom zbore v znení neskorších predpisov. Ustanovenie § 32 ods. 1 tohto zákona pri objasňovaní priestupkov v prípadoch podľa § 4 a § 5 zákona Národnej rady Slovenskej republiky č. 219/1996 Z. z. o ochrane pred zneužívaním alkoholických nápojov a o zriaďovaní a prevádzke protialkoholických záchytných izieb (ďalej len ZoOpZAN) deleguje policajtovi oprávnenie vyžadovať lekárske vyšetrenie na zistenie požitého množstva alkoholu alebo inej užitej návykovej látky.“
+
 ### § 12 — Pokuty a iné sankcie
 
 **Znenie predpisu:**
@@ -227,6 +232,12 @@ Ustanovenie § 12 je jediným sankčným ustanovením zákona. Upravuje tri druh
 **Odsek 6** priznáva výnosy z pokút obci, ktorá ich uložila.
 
 Príklad: Šestnásťročná dievčina je pri kontrole v bare pod vplyvom alkoholu. Obec jej trvalého pobytu jej uloží pokarhanie (ods. 3 a 5). Obec, na území ktorej bar pôsobí, môže zároveň do jedného roka (ods. 4) uložiť prevádzkovateľovi pokutu podľa ods. 1 za predaj alkoholu osobe mladšej ako 18 rokov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Stk/10/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Stk-10-2022.md)
+  > „V ustanovení § 12 ods. 5 zákona č. 219/1996 Z. z. o ochrane pred zneužívaním alkoholických nápojov a o zriaďovaní a prevádzke protialkoholických záchytných izieb na rozhodovanie o pokutách a na ukladanie sankcií podľa odseku 3 sa vzťahujú všeobecné predpisy o správnom konaní; miestne príslušná je obec podľa trvalého pobytu maloletého alebo mladistvého. Týmto všeobecným predpisom o správnom konaní je zákon č. 71/1967 Zb. o správnom konaní (Správny poriadok) v znení neskorších predpisov (ďalej len „Správny poriadok“). Podľa § 53 Správneho poriadku proti rozhodnutiu správneho orgánu má účastník konania právo podať odvolanie, pokiaľ zákon neustanovuje inak alebo pokiaľ sa účastník konania odvolania písomne alebo ústne do zápisnice nevzdal.“
+  *Poznámka:* NSS SR v tejto veci uznal za dôvodnú námietku, že o odvolaní proti rozhodnutiu obce rozhoduje okresný úrad v sídle kraja podľa § 4 ods. 2 písm. d) zákona č. 180/2013 Z. z. a že skoršie rozsudky NS SR boli vydané za účinnosti iných procesných predpisov.
 
 ### § 13 — Prechodné ustanovenie
 

@@ -10,3 +10,9 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 2 rozhodnutia, 
 | NSS SR | [2Stk/10/2022](NSS-SR-2Stk-10-2022.md) | 31. 7. 2023 | rozsudok | § 12 | [NSS-SR-2Stk-10-2022.md](NSS-SR-2Stk-10-2022.md) |
 
 **Ustanovenia bez judikatúry z miestnych zdrojov (7):** § 1, § 2, § 3, § 4, § 13, § 14, § 15
+
+### Rozhodnutie súdu prvej inštancie
+
+| Ustanovenie | Spisová značka | Dátum | Zdroj |
+|---|---|---|---|
+| [§ 1](../01-ochrana-pred-zneuzivanim-alkoholickych-napojov.md#jud-sk-b9625fe1c9c817b5e3f2) | [B3-61C/65/2020](db2c900b691c5cb06817e46c.md) | 2024-03-13 | ECLI:SK:MSBA4:2024:1320206752.10 |

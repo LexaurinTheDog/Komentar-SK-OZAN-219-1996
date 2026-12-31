@@ -18,6 +18,12 @@ Výslovné zaradenie piva a vína do definície má systematický význam pre §
 
 Príklad: Prevádzkovateľ kaviarne predáva „nealkoholické“ pivo s obsahom 0,5 objemového percenta alkoholu. Takýto nápoj nie je alkoholickým nápojom podľa § 1, a jeho predaj šestnásťročnému zákazníkovi preto neporušuje zákaz podľa § 2 ods. 1 písm. a) bodu 1.
 
+<a name="jud-sk-b9625fe1c9c817b5e3f2"></a>
+
+**Pivo a posúdenie rizika pri splave.** Mestský súd Bratislava IV v bode 107 zaradil medzi alkoholické nápoje podľa § 1 aj pivo. Vplyv alkoholu na rovnováhu spojil s požiadavkami splavovania rieky a s výpoveďami svedkov o strate rovnováhy žalovaného. V bodoch 116 a 117 hodnotil pitie alkoholu pri tejto činnosti ako porušenie prevenčnej povinnosti. Zodpovednosť za ujmu na zdraví žalobkyne posúdil podľa Občianskeho zákonníka.
+
+[Mestský súd Bratislava IV · B3-61C/65/2020 · 2024-03-13 · ECLI:SK:MSBA4:2024:1320206752.10](judikatura/db2c900b691c5cb06817e46c.md)
+
 ### § 2 — Obmedzujúce opatrenia
 
 **Znenie predpisu:**
